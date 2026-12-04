@@ -3,7 +3,7 @@ Imbalanced Loss for Deep Visual Odometry
 
 Zifeng Yuan, Yuyao Shen, Yiming Liu, and Yongqing Wang. Motion Imbalanced Learning of Deep Visual Odometry for Urban Driving. Submitted to IEEE Transactions on Intelligent Transportation Systems. 
 
-The project is exploited based on [DeepVO](https://github.com/ChiWeiHsiao/DeepVO-pytorch) and [MSST-VO](https://github.com/ChiWeiHsiao/DeepVO-pytorch). 
+The project is exploited based on [DeepVO](https://github.com/ChiWeiHsiao/DeepVO-pytorch) and [MSST-VO](https://github.com/zifengyuan1997/MSST-VO-Code). 
 
 The code is successfully tested in the PyTorch environment with the following packages: 
 - PyTorch 2.6.0
